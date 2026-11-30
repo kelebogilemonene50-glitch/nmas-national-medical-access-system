@@ -1,0 +1,36 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven build output
+target/
+*.class
+
+# Application logs
+*.log
+logs/
+
+# Uploaded documents and files
+nmas-uploads/
+uploads/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+
+# Local error and diagnostic files
+error.txt
+# Generated demo login credentials
+nmas-logins.pdf
